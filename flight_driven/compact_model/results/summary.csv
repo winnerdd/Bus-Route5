@@ -1,0 +1,10 @@
+case,tag,buses,status,carried,not_carried,objective,avg_wait_min,max_wait_min,trips_total,trips_with_passengers,empty_trips,solve_time_s
+flight-driven,flight_B5_max,5,Optimal,1381,119,139397,14.443,58,102,90,12,892.9
+flight-driven,flight_B6_max,6,Optimal,1464,36,118645,11.9,58,120,104,16,1148.1
+flight-driven,flight_B7,7,Optimal,1500,0,93334,9.395,58,136,115,21,427.2
+flight-driven,flight_B8,8,Optimal,1500,0,50248,6.331,54,148,129,19,255.2
+flight-driven,flight_B9,9,Optimal,1500,0,27092,4.307,46,166,142,24,127.6
+uniform (equivalence check),val_1000_1000_8,8,Optimal,2000,0,10288,3.484,10,176,176,0,10.4
+uniform (equivalence check),val_1000_500_7,7,Optimal,1500,0,10300,4.067,14,151,151,0,25.6
+uniform (equivalence check),val_500_500_6,6,Optimal,1000,0,9072,4.648,16,126,126,0,11.6
+uniform (equivalence check),val_750_500_6,6,Optimal,1250,0,12061,4.885,18,131,131,0,12.6

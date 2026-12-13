@@ -17,3 +17,7 @@ One time period is 2 minutes, so the 16-hour operating day (06:00–22:00) has 4
 | `arrivals` | Arrival period of each passenger at `CEI` and at `T2` (passenger id → period) |
 
 All files for the same demand scenario share the same passenger arrivals.
+
+## Flight-driven instances
+
+`flight_driven/` holds the flight-driven demand instances (arrivals follow a weekday flight schedule at CEI), their generator, and the code and results of the aggregated formulation solved with HiGHS. See `flight_driven/README.md`.

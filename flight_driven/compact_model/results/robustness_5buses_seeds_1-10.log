@@ -1,0 +1,14 @@
+generator reproduces instance: True True
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{"seed": 2026, "B": 5, "status": "Optimal", "unserved": 119.0, "bound": 119.0, "time": 83.6, "u_cei": 119, "u_t2": 0}
+{"seed": 1, "B": 5, "status": "Optimal", "unserved": 87.0, "bound": 87.0, "time": 97.6, "u_cei": 87, "u_t2": 0}
+{"seed": 2, "B": 5, "status": "Optimal", "unserved": 81.0, "bound": 81.0, "time": 23.0, "u_cei": 81, "u_t2": 0}
+{"seed": 3, "B": 5, "status": "Optimal", "unserved": 89.99999999999999, "bound": 89.99999999999999, "time": 510.7, "u_cei": 90, "u_t2": 0}
+{"seed": 4, "B": 5, "status": "Optimal", "unserved": 94.00000000000001, "bound": 94.00000000000001, "time": 21.2, "u_cei": 94, "u_t2": 0}
+{"seed": 5, "B": 5, "status": "Optimal", "unserved": 102.00000000000003, "bound": 102.00000000000003, "time": 20.3, "u_cei": 102, "u_t2": 0}
+{"seed": 6, "B": 5, "status": "Optimal", "unserved": 72.0, "bound": 72.0, "time": 111.9, "u_cei": 72, "u_t2": 0}
+{"seed": 7, "B": 5, "status": "Optimal", "unserved": 72.0, "bound": 72.0, "time": 132.2, "u_cei": 72, "u_t2": 0}
+{"seed": 8, "B": 5, "status": "Optimal", "unserved": 101.0, "bound": 101.0, "time": 23.3, "u_cei": 101, "u_t2": 0}
+{"seed": 9, "B": 5, "status": "Optimal", "unserved": 92.0, "bound": 92.0, "time": 25.4, "u_cei": 92, "u_t2": 0}
+{"seed": 10, "B": 5, "status": "Optimal", "unserved": 87.0000000000001, "bound": 87.0000000000001, "time": 559.2, "u_cei": 87, "u_t2": 0}

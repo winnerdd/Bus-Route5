@@ -101,6 +101,7 @@ def solve(h, time_limit=600, gap=0.0, threads=None, log=False):
     h.setOptionValue('time_limit', float(time_limit))
     h.setOptionValue('mip_rel_gap', float(gap))
     h.setOptionValue('threads', threads)
+    if os.environ.get('HSEED'): h.setOptionValue('random_seed', int(os.environ['HSEED']))
     t0 = time.time(); h.run(); el = time.time() - t0
     info = h.getInfo(); st = h.modelStatusToString(h.getModelStatus())
     return st, info.objective_function_value, info.mip_dual_bound, info.mip_gap, el

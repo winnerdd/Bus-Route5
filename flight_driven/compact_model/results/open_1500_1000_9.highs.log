@@ -1,0 +1,128 @@
+MIP has 3683 rows; 35455 cols; 73712 nonzeros; 1924 integer variables (962 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+01]
+  Cost    [1e-03, 2e+03]
+  Bound   [1e+00, 1e+01] (continuous)
+  Bound   [1e+00, 9e+00] (non-continuous)
+  RHS     [1e+00, 1e+01]
+Presolving model
+3683 rows, 35455 cols, 73712 nonzeros 0s
+3627 rows, 35416 cols, 73641 nonzeros 0s
+Presolve reductions: rows 3627(-56); columns 35416(-39); nonzeros 73641(-71) 
+
+Solving MIP model with:
+   3627 rows
+   35416 cols (960 binary, 925 integer, 0 implied int., 33531 continuous, 0 domain fixed)
+   73641 nonzeros
+   Thread count: 4 available cores, 4 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            1363861.203        Large        0      0      0         0     0.7s
+         0       0         0   0.00%   0.1495187724    1363861.203      100.00%        0      0      6      2906     1.2s
+         0       0         0   0.00%   9500.341055     1363861.203       99.30%     8073   2885    342     12889     9.9s
+         0       0         0   0.00%   10128.921751    1363861.203       99.26%    10669   3477    342     15811    15.1s
+ L       0       0         0   0.00%   10161.352437    11525.195         11.83%    13524   3580    342     16942    23.2s
+ L       0       0         0   0.00%   10161.352437    10172.201          0.11%    13524   3580    342     23456    25.6s
+
+6.5% inactive integer columns, restarting
+Model after restart has 2717 rows, 31156 cols (901 bin., 217 int., 0 impl., 30038 cont., 0 dom.fix.), and 66413 nonzeros
+
+         0       0         0   0.00%   10161.714646    10172.201          0.10%     3026      0      0     24689    26.3s
+         0       0         0   0.00%   10161.714646    10172.201          0.10%     3026   2937      4     30440    27.8s
+         0       0         0   0.00%   10167.257503    10172.201          0.05%     5187   2937      4     41166    39.6s
+
+12.0% inactive integer columns, restarting
+Model after restart has 2469 rows, 27288 cols (793 bin., 145 int., 0 impl., 26350 cont., 0 dom.fix.), and 58045 nonzeros
+
+         0       0         0   0.00%   10167.257503    10172.201          0.05%     2581      0      0     41166    40.0s
+         0       0         0   0.00%   10167.257503    10172.201          0.05%     2581   2519      3     45873    41.3s
+
+10.1% inactive integer columns, restarting
+Model after restart has 2276 rows, 24922 cols (693 bin., 113 int., 0 impl., 24116 cont., 0 dom.fix.), and 52846 nonzeros
+
+         0       0         0   0.00%   10167.312999    10172.201          0.05%     2271      0      0     45882    42.0s
+         0       0         0   0.00%   10167.312999    10172.201          0.05%     2271   2208      3     50060    42.9s
+
+16.1% inactive integer columns, restarting
+Model after restart has 2012 rows, 21482 cols (552 bin., 79 int., 0 impl., 20851 cont., 0 dom.fix.), and 45246 nonzeros
+
+         0       0         0   0.00%   10168.304647    10172.201          0.04%     1856      0      0     50111    44.6s
+
+15.4% inactive integer columns, restarting
+Model after restart has 1794 rows, 18534 cols (444 bin., 53 int., 0 impl., 18037 cont., 0 dom.fix.), and 38766 nonzeros
+
+         0       0         0   0.00%   10168.304647    10172.201          0.04%     1400      0      0     52995    45.0s
+         0       0         0   0.00%   10168.304647    10172.201          0.04%     1400   1353      3     55317    45.4s
+
+12.5% inactive integer columns, restarting
+Model after restart has 1664 rows, 16414 cols (378 bin., 44 int., 0 impl., 15992 cont., 0 dom.fix.), and 34216 nonzeros
+
+         0       0         0   0.00%   10169.255249    10172.201          0.03%     1161      0      0     55391    46.8s
+
+24.2% inactive integer columns, restarting
+Model after restart has 1469 rows, 13767 cols (260 bin., 40 int., 0 impl., 13467 cont., 0 dom.fix.), and 28431 nonzeros
+
+         0       0         0   0.00%   10169.255249    10172.201          0.03%      776      0      0     57149    47.2s
+
+11.0% inactive integer columns, restarting
+Model after restart has 1411 rows, 12677 cols (227 bin., 40 int., 0 impl., 12410 cont., 0 dom.fix.), and 26152 nonzeros
+
+         0       0         0   0.00%   10169.255249    10172.201          0.03%      626      0      0     58367    47.3s
+         0       0         0   0.00%   10169.255249    10172.201          0.03%      626    626      3     59318    47.4s
+
+8.2% inactive integer columns, restarting
+Model after restart has 1321 rows, 11679 cols (201 bin., 35 int., 0 impl., 11443 cont., 0 dom.fix.), and 24047 nonzeros
+
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   10170.133433    10172.201          0.02%      568      0      0     59392    48.5s
+         0       0         0   0.00%   10170.133433    10172.201          0.02%      568    555      3     60236    48.6s
+
+10.2% inactive integer columns, restarting
+Model after restart has 1277 rows, 10775 cols (176 bin., 30 int., 0 impl., 10569 cont., 0 dom.fix.), and 22175 nonzeros
+
+         0       0         0   0.00%   10171.100968    10172.201          0.01%      459      0      0     60264    49.3s
+         0       0         0   0.00%   10171.100968    10172.201          0.01%      459    431      4     60920    49.3s
+
+4.4% inactive integer columns, restarting
+Model after restart has 965 rows, 8177 cols (166 bin., 30 int., 0 impl., 7981 cont., 0 dom.fix.), and 16946 nonzeros
+
+         0       0         0   0.00%   10171.212116    10172.201          0.01%      403      0      0     60949    50.4s
+         0       0         0   0.00%   10171.212116    10172.201          0.01%      403    395      2     61537    50.4s
+         1       0         1 100.00%   10172.201       10172.201          0.00%     2068    396      5     61611    51.2s
+
+Solving report
+  Status            Optimal
+  Primal bound      10172.201
+  Dual bound        10172.201
+  Gap               0%
+  P-D integral      23.39
+  Solution status   feasible
+                    10172.201 (objective)
+                    2.17331291018e-14 (integrality violation)
+  Timing            51.17
+                    1.20 (Presolve)
+                        MIP    time [calls] = 0.13 [1]
+                        subMIP time [calls] = 1.07 [6]
+                    49.96 (Solve)
+                        MIP    time [calls] = 37.29 [1]
+                        subMIP time [calls] = 12.67 [6]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [6]
+  Max sub-MIP depth 4
+  Nodes             1
+  Repair LPs        0
+  LP iterations     61611
+                    8 (strong br.)
+                    14678 (separation)
+                    18128 (heuristics)

@@ -22,6 +22,8 @@ Requirements: Python 3 with `pip install highspy numpy scipy`. Runs used HiGHS 1
 - `fixed_headway.py`, `fixed_headway_carried.py`: best fixed-headway timetable (40 offsets) under the same rules.
 - `robustness_draws.py <buses> <seed list> <time limit s>`: first step for other random draws of the flight-driven demand.
 - `irr_model.py`, `irr_scenarios.py`: the cash-flow model of the paper and the IRR of each fleet.
+- `schedule_stats.py`: trips, layovers, idle per layover and empty trips of a saved schedule, in the definitions of Tables 1-3.
+- `run_case_start.py`: like `run_case.py`, but starts from a schedule saved in the old result format.
 - `results/`: solutions (`flight_B*.json`), HiGHS logs, robustness logs, equivalence checks (`val_*.json`), `summary.csv`.
 
 ## Equivalence check (uniform instances of the paper, w_max as in the instance files)
@@ -66,3 +68,19 @@ Seeds 1–10: 87, 81, 90, 94, 102, 72, 72, 101, 92, 87 (mean 87.8). Seed 11: 83.
 ## IRR at a fare of 25 THB (equity / project)
 5 buses uniform 29.2% / 16.2%; 5 buses flight-driven 18.9% / 11.8% (21.6% / 13.0% at the mean of seeds 1–10);
 6 buses 7.8% / 6.7%; 7 buses −2.9% / 1.3%. Annual ridership = 400,000 × share of CEI passengers carried + 182,500.
+
+## Uniform-demand rows that hit the 24-hour limit in the paper, re-solved (all proven optimal)
+| CEI/T2 | Buses | Paper (CPLEX, 24 h) | Compact form (HiGHS) | Time (s) | Avg. wait | Max. wait | Trips with passengers | Idle per layover (min) |
+|---|---|---|---|---|---|---|---|---|
+| 1,000/500 | 5 | 27,276 (gap 3.6%) | 27,086 | 656 | 6.944 | 24 | 111 | 1.283 |
+| 1,000/1,000 | 5 | 42,444 (gap 6.2%) | 41,334 | 2,307 | 7.522 | 24 | 114 | 0.771 |
+| 1,500/500 | 7 | 25,242 (gap 17.8%) | 21,647 | 242 | 5.349 | 16 | 157 | 0.520 |
+| 1,500/500 | 8 | 11,374 (gap 4.6%) | 11,189 | 214 | 3.723 | 12 | 176 (+1 empty) | 1.018 |
+| 1,500/500 | 9 | 7,979 (gap 1.7%) | 7,977 | 123 | 3.095 | 10 | 197 | 1.202 |
+| 1,500/1,000 | 7 | no solution found | 26,184 | 658 | 5.285 | 16 | 157 | 0.533 |
+| 1,500/1,000 | 8 | 14,101 (gap 1.8%) | 14,077 | 134 | 3.716 | 12 | 177 | 1.124 |
+| 1,500/1,000 | 9 | 10,206 (gap 1.1%) | 10,172 | 51 | 3.125 | 10 | 201 | 0.729 |
+
+Files `results/open_*.json`, statistics by `schedule_stats.py` (definitions of Tables 1-3), table in `results/summary_uniform_resolved.csv`.
+The 1,000/1,000 five-bus run was started from the schedule CPLEX had found (`run_case_start.py`); the others started from scratch.
+Tables 1, 3 and 4 of the paper keep the values obtained with the original form; a recomputation of all uniform instances in the compact form is reported separately.
